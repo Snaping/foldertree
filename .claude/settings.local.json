@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(npm init:*)",
+      "Bash(mkdir -p D:WorkSpaceAgentMultiSoloSpace610foldertreesrctypes)",
+      "Bash(mkdir -p D:WorkSpaceAgentMultiSoloSpace610foldertreesrcdata)",
+      "Bash(mkdir -p D:WorkSpaceAgentMultiSoloSpace610foldertreesrcstore)",
+      "Bash(mkdir -p D:WorkSpaceAgentMultiSoloSpace610foldertreesrcutils)",
+      "Bash(mkdir -p D:WorkSpaceAgentMultiSoloSpace610foldertreesrchooks)",
+      "WebFetch(domain:localhost)",
+      "Bash(curl -s http://localhost:5174/)"
+    ]
+  }
+}
