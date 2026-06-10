@@ -1,0 +1,50 @@
+/* ============================================================
+   icons.css — icon sizing and twistie animations
+   ============================================================ */
+
+/* ── Twistie (expand/collapse chevron) ──────────────── */
+
+.ft-twistie {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+  color: #cccccc;
+}
+
+.ft-twistie svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ft-twistie--expanded {
+  transform: rotate(90deg);
+}
+
+.ft-twistie--hidden {
+  visibility: hidden;
+}
+
+.ft-twistie--loading {
+  color: #007fd4;
+}
+
+/* ── File/folder icon ───────────────────────────────── */
+
+.ft-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-right: 4px;
+}
+
+.ft-icon svg {
+  width: 16px;
+  height: 16px;
+}

@@ -1,0 +1,83 @@
+/* ============================================================
+   tree.css — main tree styles, row layout, selection/focus
+   ============================================================ */
+
+.ft-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  color: #cccccc;
+  background: #1e1e1e;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ── Row ────────────────────────────────────────────── */
+
+.ft-row {
+  display: flex;
+  align-items: center;
+  padding-right: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+}
+
+.ft-row:hover {
+  background: #2a2d2e;
+}
+
+.ft-row--selected {
+  background: #094771 !important;
+}
+
+.ft-row--focused {
+  border-color: #007fd4;
+}
+
+.ft-row--selected.ft-row--focused {
+  background: #094771 !important;
+  border-color: #007fd4;
+}
+
+/* ── Indent ─────────────────────────────────────────── */
+
+.ft-indent {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* ── Label ──────────────────────────────────────────── */
+
+.ft-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 22px;
+}
+
+/* ── Inline edit input ──────────────────────────────── */
+
+.ft-inline-input {
+  flex: 1;
+  height: 18px;
+  margin: 0;
+  padding: 0 4px;
+  border: 1px solid #007fd4;
+  border-radius: 2px;
+  background: #3c3c3c;
+  color: #cccccc;
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.ft-inline-input:focus {
+  border-color: #007fd4;
+}

@@ -1,0 +1,239 @@
+/* ============================================================
+   demo.css — demo page layout and styling
+   ============================================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #1a1a1a;
+  color: #cccccc;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ── Header ─────────────────────────────────────────── */
+
+.demo-header {
+  padding: 12px 20px;
+  background: #252526;
+  border-bottom: 1px solid #333;
+}
+
+.demo-header h1 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.demo-subtitle {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* ── Toolbar ────────────────────────────────────────── */
+
+.demo-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 20px;
+  background: #2d2d2d;
+  border-bottom: 1px solid #333;
+  flex-wrap: wrap;
+}
+
+.demo-btn {
+  padding: 4px 12px;
+  border: 1px solid #555;
+  border-radius: 3px;
+  background: #3c3c3c;
+  color: #cccccc;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.demo-btn:hover {
+  background: #4c4c4c;
+}
+
+.demo-btn--accent {
+  background: #094771;
+  border-color: #007fd4;
+  color: #fff;
+}
+
+.demo-btn--accent:hover {
+  background: #0b5a8e;
+}
+
+.demo-btn--small {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.demo-divider {
+  width: 1px;
+  height: 20px;
+  background: #555;
+  margin: 0 4px;
+}
+
+.demo-info {
+  font-size: 12px;
+  color: #888;
+  margin-left: 4px;
+}
+
+/* ── Panels ─────────────────────────────────────────── */
+
+.demo-panels {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  gap: 1px;
+  background: #333;
+}
+
+.demo-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #1e1e1e;
+  min-width: 0;
+}
+
+.demo-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  background: #252526;
+  border-bottom: 1px solid #333;
+  flex-shrink: 0;
+}
+
+.demo-panel-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #999;
+}
+
+.demo-panel-hint {
+  font-size: 11px;
+  color: #666;
+}
+
+.demo-tree {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* ── Event log ──────────────────────────────────────── */
+
+.demo-log-panel {
+  height: 150px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background: #1e1e1e;
+  border-top: 1px solid #333;
+}
+
+.demo-log {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+}
+
+.demo-log-entry {
+  padding: 2px 0;
+  border-bottom: 1px solid #2a2a2a;
+  line-height: 1.4;
+}
+
+.demo-log-time {
+  color: #555;
+  margin-right: 8px;
+}
+
+.demo-log-entry strong {
+  color: #4fc1ff;
+  font-weight: 500;
+}
+
+.demo-log-entry em {
+  color: #888;
+  font-style: normal;
+}
+
+/* ── Footer ─────────────────────────────────────────── */
+
+.demo-footer {
+  padding: 8px 20px;
+  background: #007fd4;
+  font-size: 12px;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.demo-shortcuts {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.demo-shortcuts strong {
+  font-weight: 600;
+}
+
+kbd {
+  display: inline-block;
+  padding: 1px 5px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  font-family: inherit;
+  font-size: 11px;
+  margin: 0 1px;
+}
+
+/* ── Scrollbar ──────────────────────────────────────── */
+
+.demo-log::-webkit-scrollbar {
+  width: 8px;
+}
+
+.demo-log::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.demo-log::-webkit-scrollbar-thumb {
+  background: rgba(121, 121, 121, 0.4);
+  border-radius: 4px;
+}
